@@ -1,0 +1,6 @@
+SampleID SampleName     CollectionDate    Status
+S001    Water Test 1   2026-01-15        Pending
+S002    Soil Test A    2026-01-16        Completed
+S003    Water Test 2   2026-01-17        Pending
+S004    Air Test B     2026-01-18        Completed
+S005    Soil Test C    2026-01-19        Pending

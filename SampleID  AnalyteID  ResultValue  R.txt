@@ -1,0 +1,6 @@
+ SampleID  AnalyteID  ResultValue  ResultDate     Analyst 
+
+ S001      A002       3.5          15-6-2026       Rathin 
+ S002      A001       6.8          15-6-2026       Rathin  
+ S003      A002       4.1          15-6-2026       Rathin  
+ S004      A003       450          15-6-2026       Rathin 

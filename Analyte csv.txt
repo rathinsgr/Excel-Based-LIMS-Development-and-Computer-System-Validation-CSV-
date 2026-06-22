@@ -1,0 +1,4 @@
+AnalyteID	 AnalyteName         Unit	        Method
+A001	          pH	            pH units  	        EPA 150.1
+A002	        Turbidity	       NTU	        EPA 180.1
+A003	       Conductivity	      µS/cm	        EPA 120.1
